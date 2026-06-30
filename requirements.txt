@@ -1,0 +1,12 @@
+speechrecognition
+sounddevice
+scipy
+edge-tts
+playsound==1.2.2
+requests
+pyautogui
+ollama
+python-dotenv>=1.0.0 
+yt-dlp       
+pydub        
+loguru>=0.7.0       
